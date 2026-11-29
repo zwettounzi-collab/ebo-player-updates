@@ -1,6 +1,1 @@
-{
-  "versionCode": 15,
-  "versionName": "1.15",
-  "apkUrl": "https://github.com/zwettounzi-collab/ebo-player-updates/releases/download/V1.15/EBO-PLAYER-1.15.apk",
-  "notes": "تحسين واجهة المشغّل على الهاتف وإخفاء أشرطة النظام مع أزرار التحكم، وإضافة وضع صورة داخل صورة (PiP).\n\nAmélioration de l'interface du lecteur sur téléphone, masquage des barres système avec les commandes et ajout du mode image dans l'image (PiP)."
-}
+{"versionCode":18,"versionName":"1.18","apkUrl":"https://github.com/zwettounzi-collab/ebo-player-updates/releases/download/v1.18/EBO-PLAYER-1.18.apk","notes":"EBO PLAYER 1.18"}
